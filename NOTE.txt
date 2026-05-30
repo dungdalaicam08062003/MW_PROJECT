@@ -1,0 +1,11 @@
+LƯU ý làm báo cáo tốt nghiệp 
+
+nên làm quá trinhg minh build AI và test các sensror cũng nhưu build hệ thống nó giúp làm dài báo cáo 
+
+echo "# MW_PROJECT" >> README.md
+git init
+git add .
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/dungdalaicam08062003/MW_PROJECT.git
+git push -u origin main
